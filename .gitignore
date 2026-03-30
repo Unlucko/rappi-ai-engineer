@@ -4,15 +4,11 @@ __pycache__/
 .env
 .DS_Store
 
-competitive-intelligence/output/scraped_data.*
-competitive-intelligence/output/competitive_report.*
-competitive-intelligence/output/charts/
-competitive-intelligence/output/screenshots/*.png
-competitive-intelligence/output/screenshots/*.json
-competitive-intelligence/output/scraper.log
 competitive-intelligence/output/didi_cookies.json
 competitive-intelligence/output/didi_storage.json
+competitive-intelligence/output/didi_live_data.json
 competitive-intelligence/output/rappi_live_data.json
 competitive-intelligence/output/ubereats_live_data.json
-competitive-intelligence/output/didi_live_data.json
+competitive-intelligence/output/scraper.log
+competitive-intelligence/output/screenshots/*.json
 competitive-intelligence/didi_login.py
